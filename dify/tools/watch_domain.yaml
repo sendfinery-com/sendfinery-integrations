@@ -1,0 +1,22 @@
+identity:
+  name: "watch_domain"
+  author: "podshalocef"
+  label:
+    en_US: "Watch domain"
+description:
+  human:
+    en_US: "Watch a domain."
+  llm: "Watch a domain. Starts watching a domain and checks its SPF, DMARC, DKIM (common selectors) and MX at once. Returns the domain with its first check's findings; it is checked again every 7 days. A free account watches 1 domain, Essential 10 and Scale 50."
+parameters:
+  - name: "domain"
+    type: "string"
+    required: true
+    label:
+      en_US: "Domain"
+    human_description:
+      en_US: "The domain to watch, such as example.com. A URL or an email address is accepted too; only its domain is used."
+    llm_description: "The domain to watch, such as example.com. A URL or an email address is accepted too; only its domain is used."
+    form: "llm"
+extra:
+  python:
+    source: "tools/watch_domain.py"

@@ -1,0 +1,22 @@
+identity:
+  name: "analyze_email_headers"
+  author: "podshalocef"
+  label:
+    en_US: "Analyze email headers"
+description:
+  human:
+    en_US: "Analyze an email header."
+  llm: "Analyze an email header. Read a pasted message header and report how the message was delivered."
+parameters:
+  - name: "headers"
+    type: "string"
+    required: true
+    label:
+      en_US: "Headers"
+    human_description:
+      en_US: "The message header as text: the lines from the first Received: down to the blank line before the body, as your mail program shows them under 'Show original' or 'View message source'. A whole message is fine; the body is ignored. At most 200 KB. The header is parsed in memory and not stored."
+    llm_description: "The message header as text: the lines from the first Received: down to the blank line before the body, as your mail program shows them under 'Show original' or 'View message source'. A whole message is fine; the body is ignored. At most 200 KB. The header is parsed in memory and not stored."
+    form: "llm"
+extra:
+  python:
+    source: "tools/analyze_email_headers.py"

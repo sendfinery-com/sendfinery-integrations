@@ -1,0 +1,22 @@
+identity:
+  name: "get_watched_domain"
+  author: "podshalocef"
+  label:
+    en_US: "Get watched domain"
+description:
+  human:
+    en_US: "Get a watched domain's report."
+  llm: "Get a watched domain's report. Returns a watched domain's report: the latest check's snapshot and findings, the last 10 checks with what changed in each, and its DMARC aggregate report totals for the last 7 and 30 days with the sources that failed both aligned DKIM and aligned SPF."
+parameters:
+  - name: "name"
+    type: "string"
+    required: true
+    label:
+      en_US: "Name"
+    human_description:
+      en_US: "The watched domain's name, such as example.com, or its `id`."
+    llm_description: "The watched domain's name, such as example.com, or its `id`."
+    form: "llm"
+extra:
+  python:
+    source: "tools/get_watched_domain.py"

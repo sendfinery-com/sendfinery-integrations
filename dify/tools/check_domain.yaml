@@ -1,0 +1,22 @@
+identity:
+  name: "check_domain"
+  author: "podshalocef"
+  label:
+    en_US: "Check domain"
+description:
+  human:
+    en_US: "Check a domain's email setup (SPF, DKIM, DMARC, MX)."
+  llm: "Check a domain's email setup (SPF, DKIM, DMARC, MX). Run the SPF, DMARC, DKIM and MX checks of a domain at once."
+parameters:
+  - name: "domain"
+    type: "string"
+    required: true
+    label:
+      en_US: "Domain"
+    human_description:
+      en_US: "The domain to check, such as example.com. A URL or an email address is accepted too; only its domain is used."
+    llm_description: "The domain to check, such as example.com. A URL or an email address is accepted too; only its domain is used."
+    form: "llm"
+extra:
+  python:
+    source: "tools/check_domain.py"

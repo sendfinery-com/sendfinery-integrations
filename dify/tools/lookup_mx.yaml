@@ -1,0 +1,22 @@
+identity:
+  name: "lookup_mx"
+  author: "podshalocef"
+  label:
+    en_US: "Lookup mx"
+description:
+  human:
+    en_US: "Look up a domain's mail servers (MX)."
+  llm: "Look up a domain's mail servers (MX). List the mail servers (MX records) of a domain, sorted by preference, with the IPv4 and IPv6 addresses each one resolves to."
+parameters:
+  - name: "domain"
+    type: "string"
+    required: true
+    label:
+      en_US: "Domain"
+    human_description:
+      en_US: "The domain to look up, such as example.com. A URL or an email address works too: only its domain is used. Internationalized names are accepted."
+    llm_description: "The domain to look up, such as example.com. A URL or an email address works too: only its domain is used. Internationalized names are accepted."
+    form: "llm"
+extra:
+  python:
+    source: "tools/lookup_mx.py"

@@ -1,0 +1,31 @@
+identity:
+  name: "lookup_dns"
+  author: "podshalocef"
+  label:
+    en_US: "Lookup dns"
+description:
+  human:
+    en_US: "Look up a domain's DNS records."
+  llm: "Look up a domain's DNS records. Look up a domain's DNS records through public resolvers (Quad9, then Cloudflare), with no cache, so the answer is what the internet sees now."
+parameters:
+  - name: "domain"
+    type: "string"
+    required: true
+    label:
+      en_US: "Domain"
+    human_description:
+      en_US: "The domain to look up, such as example.com. A URL or an email address is accepted too; only its domain is used."
+    llm_description: "The domain to look up, such as example.com. A URL or an email address is accepted too; only its domain is used."
+    form: "llm"
+  - name: "types"
+    type: "string"
+    required: false
+    label:
+      en_US: "Types"
+    human_description:
+      en_US: "The record types to look up: any of A, AAAA, MX, TXT, NS, CNAME, SOA and CAA. Leave it out to look up all eight. (JSON array)"
+    llm_description: "The record types to look up: any of A, AAAA, MX, TXT, NS, CNAME, SOA and CAA. Leave it out to look up all eight. (JSON array)"
+    form: "llm"
+extra:
+  python:
+    source: "tools/lookup_dns.py"

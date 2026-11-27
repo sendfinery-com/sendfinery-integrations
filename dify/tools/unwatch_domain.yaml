@@ -1,0 +1,22 @@
+identity:
+  name: "unwatch_domain"
+  author: "podshalocef"
+  label:
+    en_US: "Unwatch domain"
+description:
+  human:
+    en_US: "Stop watching a domain."
+  llm: "Stop watching a domain. Stops watching a domain and deletes its check history and DMARC reports."
+parameters:
+  - name: "name"
+    type: "string"
+    required: true
+    label:
+      en_US: "Name"
+    human_description:
+      en_US: "The watched domain's name, such as example.com, or its `id`."
+    llm_description: "The watched domain's name, such as example.com, or its `id`."
+    form: "llm"
+extra:
+  python:
+    source: "tools/unwatch_domain.py"

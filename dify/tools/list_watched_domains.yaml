@@ -1,0 +1,13 @@
+identity:
+  name: "list_watched_domains"
+  author: "podshalocef"
+  label:
+    en_US: "List watched domains"
+description:
+  human:
+    en_US: "List your watched domains."
+  llm: "List your watched domains. Lists the domains you watch, oldest first, with each one's latest grade and when it is checked next, plus your plan's `limit` and how many you watch (`used`). Past the limit, after a downgrade, the newest domains are `paused`: kept, but not checked until your plan allows them again."
+parameters: []
+extra:
+  python:
+    source: "tools/list_watched_domains.py"

@@ -1,0 +1,38 @@
+identity:
+  author: "podshalocef"
+  name: "sendfinery"
+  label:
+    en_US: "Sendfinery"
+  description:
+    en_US: "Check a domain's SPF, DKIM, DMARC and MX records, look up DNS and read email headers. Web, API, MCP."
+  icon: "icon.svg"
+  tags:
+    - "productivity"
+    - "utilities"
+credentials_for_provider:
+  x_api_key:
+    type: "secret-input"
+    required: false
+    label:
+      en_US: "Sendfinery API key (optional)"
+    placeholder:
+      en_US: "Leave empty to use the free daily allowance"
+    help:
+      en_US: "Get a free Sendfinery API key"
+    url: "https://sendfinery.com/go/dify?to=/app/api-keys"
+tools:
+  - "tools/get_me.yaml"
+  - "tools/list_watched_domains.yaml"
+  - "tools/watch_domain.yaml"
+  - "tools/get_watched_domain.yaml"
+  - "tools/unwatch_domain.yaml"
+  - "tools/check_domain.yaml"
+  - "tools/analyze_email_headers.yaml"
+  - "tools/lookup_dns.yaml"
+  - "tools/lookup_mx.yaml"
+  - "tools/check_dmarc.yaml"
+  - "tools/check_dkim.yaml"
+  - "tools/check_spf.yaml"
+extra:
+  python:
+    source: "provider/sendfinery.py"
