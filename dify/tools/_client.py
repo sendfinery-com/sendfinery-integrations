@@ -11,7 +11,7 @@ BASE_URL = 'https://api.sendfinery.com'
 AUTH_HEADER = 'X-API-Key'
 CREDENTIAL = 'x_api_key'
 KEY_URL = 'https://sendfinery.com/go/dify?to=/app/api-keys'
-USER_AGENT = 'sendfinery-dify/1.0.1'
+USER_AGENT = 'sendfinery-dify/1.0.2'
 TIMEOUT = 240
 TITLE = 'Sendfinery'
 FORM_FIELDS = 'form_fields'
